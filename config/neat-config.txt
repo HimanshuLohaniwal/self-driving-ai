@@ -1,0 +1,60 @@
+# NEAT configuration template.
+# Kept for the NEAT experiment (ai/neat_training.py).
+# Tune these values when that experiment is implemented;
+# the main custom-network path uses ai/neural_network.py + ai/backprop.py.
+
+[NEAT]
+fitness_criterion     = max
+fitness_threshold     = 100.0
+pop_size              = 50
+reset_on_extinction   = False
+
+[DefaultGenome]
+activation_default      = tanh
+activation_options      = tanh sigmoid relu
+activation_mutate_rate  = 0.0
+activation_mutation_gauss_sigma = 0.5
+aggregation_default     = sum
+aggregation_mutate_rate = 0.0
+aggregation_options     = sum
+compatibility_disjoint_coefficient = 1.0
+compatibility_weight_coefficient = 0.5
+conn_add_prob           = 0.5
+conn_add_sprite_rate    = 0.0
+conn_delete_prob        = 0.5
+conn_delete_rate        = 0.0
+conn_mutate_rate        = 1.0
+conn_mutate_power       = 0.0
+enabled_default         = True
+enabled_mutate_rate     = 0.01
+feed_forward            = True
+initial_connection      = spot or full
+link_add_prob           = 0.5
+link_delete_prob        = 0.5
+node_add_prob           = 0.2
+node_delete_prob        = 0.2
+num_hidden              = 0
+num_inputs              = 5
+num_outputs             = 2
+species_cutoff_rate     = 0.25
+stagnation_limit        = 15
+stagnation_species_cutoff_limit = 5
+weight_init_mean        = 0.0
+weight_init_std         = 1.0
+weight_max_value        = 30
+weight_min_value        = -30
+weight_mutate_rate      = 0.8
+weight_mutate_power     = 0.0
+weight_replace_rate     = 0.1
+
+[DefaultReproduction]
+elitism                = 2
+survival_threshold     = 0.2
+
+[DefaultStagnation]
+species_fitness_func = max
+max_stagnation = 20
+species_elitism = 2
+
+[DefaultSpeciesSet]
+compatibility_threshold = 3.0
